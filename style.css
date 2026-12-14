@@ -942,6 +942,18 @@ p {
   color: rgba(255, 255, 255, 0.65);
 }
 
+.footer-contact {
+  margin-top: 0.8rem;
+  font-style: normal;
+}
+
+.footer-contact a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
+}
+
 .site-footer .logo-image {
   filter: brightness(0) invert(1);
   opacity: 0.95;
